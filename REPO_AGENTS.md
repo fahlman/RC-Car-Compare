@@ -68,9 +68,12 @@ pull requests. Scope and data rules for contributors are in
 ## Release
 
 - GitHub Pages publishes `main` / `(root)` at
-  https://code.fahlsing.com/RC-Car-Compare/, the custom domain of
-  `fahlman.github.io`. Every push to `main` updates the live site within a few
-  minutes. There are no versions or tags.
+  https://fahlman.github.io/RC-Car-Compare/. Every push to `main` updates the
+  live site within a few minutes. There are no versions or tags.
+- The old address, https://code.fahlsing.com/RC-Car-Compare/, stopped working
+  on 2026-12-01, when code.fahlsing.com was retired. Ryan's site has a page for
+  this project at https://ryan.fahlsing.com/apps/rc-car-compare that links to
+  the live site. If the address changes, update that page too.
 - Pages builds the repository with Jekyll. A symlink that points outside the
   repository makes the build fail, so `AGENTS.md` is a regular file here.
 - `AMAZON_TAG` in `index.html` is empty until Ryan has an Amazon Associates

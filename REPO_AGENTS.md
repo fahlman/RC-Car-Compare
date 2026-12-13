@@ -62,8 +62,8 @@ pull requests. Scope and data rules for contributors are in
 - **Check car data** (`.github/workflows/validate.yml`) runs
   `node scripts/validate.js` on pull requests and on pushes to `main` that
   change `cars.json` or `scripts/validate.js`.
-- Pending: the README suggests making this check required on `main` through
-  branch protection. That hasn't been approved or set up.
+- The check is not required on `main`. The README suggests it as an optional
+  step, and Ryan decided on 2026-12-12 not to add it.
 
 ## Release
 
